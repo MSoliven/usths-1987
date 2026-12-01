@@ -1034,7 +1034,7 @@ export const sections: SectionData[] = [
       { name: 'Joselito G. Tolentino', image: 'students/joselito-tolentino.webp' },
       { name: 'Marcelito B. Torres', image: 'students/marcelito-torres.webp' },
       { name: 'George P. Tubera', image: 'students/george-tubera.webp' },
-      { name: 'Darwin N. Tungol', image: 'students/darwin-tungol.webp' },
+      { name: 'Darwin N. Tuñgol', image: 'students/darwin-tungol.webp' },
       { name: 'Rommel M. Turbanos', image: 'students/rommel-turbanos.webp' },
       { name: 'Tirso M. Velasco', image: 'students/tirso-velasco.webp' },
       { name: 'Jose Mari C. Viviezca', image: 'students/jose-viviezca.webp' },
